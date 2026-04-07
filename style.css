@@ -1,0 +1,91 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #0f172a;
+  color: white;
+  line-height: 1.6;
+}
+
+/* NAVBAR */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 40px;
+  background: #020617;
+}
+
+nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: cyan;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero h1 {
+  font-size: 40px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 24px;
+  background: cyan;
+  color: black;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+/* SECTIONS */
+section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.dark {
+  background: #020617;
+}
+
+/* SKILLS */
+.skills span {
+  background: #1e293b;
+  padding: 10px 15px;
+  margin: 5px;
+  display: inline-block;
+  border-radius: 20px;
+}
+
+/* PROJECT CARD */
+.card {
+  background: #1e293b;
+  padding: 25px;
+  margin: 20px auto;
+  max-width: 400px;
+  border-radius: 10px;
+}
+
+.card a {
+  color: cyan;
+  text-decoration: none;
+}
+
+/* FOOTER */
+footer {
+  background: black;
+  padding: 20px;
+  text-align: center;
+  font-size: 14px;
+}
